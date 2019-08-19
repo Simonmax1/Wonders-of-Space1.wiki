@@ -6,3 +6,5 @@ This game is developed for people that like playing space invaders. This game is
 file:///C:/Users/Simon%20Meyer/Pictures/Screenshots/Screenshot%20(6).png
 
 ## The start of the developing process
+
+![](https://github.com/Simonmax1/Wonders-of-Space1/blob/master/photos/Annotation%202019-08-13%20102033.png?raw=true)
