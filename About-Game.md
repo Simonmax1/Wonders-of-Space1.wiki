@@ -1,2 +1,5 @@
+# Why I thought about the game:
+I thought about different types of games like Chess, Catch the alien and more but it didn't make my spine shake like my own design of The Dodge game with my own unique touche like having satellites and meteors to give the game a hard touch. This game is quite unique because of the division between the satellites and the meteors, for example, the meteors come from the left side of the screen(panel)to the right side of the screen(panel). The satellites, on the other hand, comes from the top of the screen(panel) down to the bottom of the screen(panel).
+
 # What is this game about:
 This game is about trying to out manoeuver the meteors and satellites of the game with the arrow keys can be used to move the aircraft in the direction that you want up, down, left and right. You as the player (aircraft) has 40 lives that can be drained by hitting the Meteors and Satellites(they both take one hit point = 40 lives -1 ). After losing all your life, there will be a message that states your user name and the level and score you have reached. Good Luck and I hope that you will survive !!!  
