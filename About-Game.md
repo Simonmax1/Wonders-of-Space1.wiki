@@ -1,0 +1,2 @@
+# What is this game about:
+This game is about trying to out manoeuver the meteors and satellites of the game with the arrow keys can be used to move the aircraft in the direction that you want up, down, left and right. You as the player (aircraft) has 40 lives that can be drained by hitting the Meteors and Satellites(they both take one hit point = 40 lives -1 ). After losing all your life, there will be a message that states your user name and the level and score you have reached. Good Luck and I hope that you will survive !!!  
