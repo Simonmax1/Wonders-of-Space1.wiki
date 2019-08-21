@@ -1,7 +1,6 @@
 # Welcome to the Wonders-of-Space1 wiki!
 ### Created By Simon Meyer
 
-This game is developed for people that like playing space invaders. This game is quite different because I have changed the Character to give the audience a different experience of the game.
-
-
+### 
+This game is an alternative version from the Dodge and the Space invaders games. This game is created to give a fresh feel to the new or older generation of Space invaders fans that want to try out something new but similar to Space invaders or Dodge.
 
