@@ -7,6 +7,9 @@ Wonders of Space1 is a game similar to Dodge and Space Invaders. This game is ai
 I think this couple of weeks if struggled but also learned a few things about C# like what a loop is and how to stop flickering of characters, I still don't know all the stuff about C# but I know now more than I knew about it back when I started this Assesment.
 
 Page 1: About game
-Page 2: Game Decition
-Page 3:
-Page 4:
+
+Page 2: Game Choices
+
+Page 3: My Character
+
+Page 4: My Chode
