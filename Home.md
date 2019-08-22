@@ -1,6 +1,6 @@
 # Welcome to the Wonders-of-Space1 wiki!
 ### Created By Simon Meyer
 
-### Brief description about Wonders of Space1 documentation.
-I didn't know a lot about C# and but the help of tutorials and help from generic people
+### Brief description about Wonders of Space1 documentation
+Wonders of Space1 is a game similar to Dodge and Space Invaders. This game is aimed to give enjoyment to people that want to   
 
