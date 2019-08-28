@@ -1,0 +1,11 @@
+### My game Choices:
+* Catch the Bean
+Catch the been is a replica of catch the alien but with a limited time frame with speed boosts when you find a bean skin.
+* Escape the lasers:
+Escape the laser is like doge but with a spaceship/satellite to shoot lasers at you and you need to dodge that and ship scraps flouting in space where this game takes place (setting).
+* Find the Right Apple:
+Finding the right apple is like dodge and catch the alien combined it includes life and score that the user needs to type in
+with the player trying to catch the apple the curser needs to dodge the worms that want to eat the apple.
+
+### Why I chose this game:
+I decided to use the dodge method code to create my game because it will be an idealise use and will be good to have that code to display the game to the player in a way I see my game. This game is similar to Dodge but with different Characters and code. This game displays unique characteristics that the user will like e.g. to type in their own amount of lives.
